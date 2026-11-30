@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praktikum 6 - Basic JavaScript</title>
+</head>
+<body>
+
+    <h2>Program Perhitungan Nilai Mahasiswa</h2>
+    <p>Buka Console untuk melihat hasil program.</p>
+
+    <script>
+        // 1. Data mahasiswa
+        let nama = "abi bakrin lubis";
+
+        // 2. Memasukkan nilai mahasiswa
+        let tugas = 80;
+        let uts = 70;
+        let uas = 90;
+
+        // 3. Menghitung nilai akhir
+        let nilaiAkhir = (tugas * 0.25) +
+                         (uts * 0.35) +
+                         (uas * 0.40);
+
+        // 4. Membulatkan nilai akhir
+        nilaiAkhir = Math.round(nilaiAkhir);
+
+        // 5. Menentukan status kelulusan
+        let status;
+
+        if (nilaiAkhir >= 60) {
+            status = "LULUS";
+        } else {
+            status = "TIDAK LULUS";
+        }
+
+        // 6. Menampilkan hasil menggunakan console.log()
+        console.log("===== HASIL NILAI MAHASISWA =====");
+        console.log("Nama Mahasiswa : " + nama);
+        console.log("Nilai Tugas    : " + tugas);
+        console.log("Nilai UTS      : " + uts);
+        console.log("Nilai UAS      : " + uas);
+        console.log("Nilai Akhir    : " + nilaiAkhir);
+        console.log("Status         : " + status);
+        console.log("=================================");
+    </script>
+
+</body>
+</html>
